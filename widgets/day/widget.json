@@ -1,1 +1,44 @@
-{"skill": "fdf2773c.d156b13d", "harness": "1.1", "name": "Day", "prompt": "A handwritten Day page, black ballpoint on white paper, white ink on black at night. One mode at a time by the clock: from 5 AM the morning routine, from noon the next 3 things, from 9 PM wind down. Tap a line to check it, tap again to undo. Circle is now, underline is next. When all is checked: All done. Nice day. Sample data only.", "look": {"level": 3, "style": "Ballpoint page", "idea": "What to do in this part of the day", "hero": "The lines of this part of the day", "archetype": "headline", "palette": "black ink, white paper", "type": "pen letters as paths"}, "hosts": [], "location": false, "settings": [], "connector": null, "updates": [{"kind": "clock", "origin": "asked", "words": "by the clock", "every": 480}]}
+{
+ "name": "Day",
+ "prompt": "A handwritten Day page, black ballpoint on white paper, white ink on black at night. It shows numbers, what they mean, and the next move: how many tasks are late, in review and due in 7 days, one line of insight, then the next move in a circle, then what comes after and the next event. Real calendar and tasks, read each morning by a scheduled task. From 5 AM to noon the morning routine comes first, from 9 PM wind down. Tap a ring to check a line off, tap the words to open the real event or task, undo takes a check back.",
+ "look": {
+  "level": 3,
+  "style": "Ballpoint page",
+  "idea": "The numbers, what they mean, the next move",
+  "hero": "The circled next move",
+  "archetype": "headline",
+  "palette": "black ink, white paper",
+  "type": "pen letters as paths",
+  "verdict": "Start here"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "routine",
+   "origin": "asked",
+   "words": "each morning",
+   "cron": "CRON_TZ=America/Los_Angeles 35 4 * * *",
+   "when": "every morning at about 4:35",
+   "reads": [
+    "Google Calendar",
+    "Notion",
+    "Todoist"
+   ],
+   "most": {
+    "kpis": 3,
+    "teams": 5,
+    "events": 12,
+    "tasks": 6
+   }
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 420
+  }
+ ],
+ "feed": true
+}

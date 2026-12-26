@@ -8,15 +8,15 @@ Handwritten iPhone widgets made with Claude: black ballpoint on white paper, whi
 
 | Widget | State |
 | --- | --- |
-| Day | Built. Passes the preview checks, not yet confirmed on a real iPhone |
+| Day | Version 2: numbers, one insight, the next move. Real data is read each morning by a scheduled Claude task |
 | Run Trail, Road, Fuel, Grocery, People | Not started |
 
 ## What is here
 
-- `widgets/day/`: the widget (`widget.js` is generated, so change `tools/build_day.py`)
+- `widgets/day/`: the widget (`widget.js` is generated, so change `src.js` and run `tools/build_day.py`), with sample data in `data.json`
 - `tools/build_day.py`: builds `widget.js` (`pip install fonttools brotli`)
-- `tools/test_day.js`: tests the clock, ticks, undo and daily reset
-- `tools/check_day.sh`: runs Claude's iphone-widget-builder checker on each mode
+- `tools/test_day.js`: tests the clock, what comes next, ticks, undo, daily reset and bad data
+- `tools/check_day.sh`: runs Claude's iphone-widget-builder checker at fixed moments
 - `tools/preview_day.js`: draws `previews/day.png` after a check
 - `experiments/ink-test/`: the first handwriting test
 
@@ -24,7 +24,9 @@ Handwritten iPhone widgets made with Claude: black ballpoint on white paper, whi
 
 - Claude widgets have no handwriting font, so each letter is drawn as a path.
 - Widget code can be 64 KB at most, and all timeline pictures of one size 400,000 characters. The letter outlines are simplified to fit.
-- Ticks are saved only on the phone.
+- Ticks are saved only on the phone. They do not change Notion or Todoist.
+- Widgets cannot read banks, QuickBooks, Strava or Apple Health.
+- Real data and the daily task's text stay out of this public repository.
 
 ## Font
 

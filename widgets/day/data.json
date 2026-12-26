@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-26T20:00:00Z",
+ "kpis": [
+  {
+   "value": 9,
+   "label": "late",
+   "link": "https://example.com/late"
+  },
+  {
+   "value": 5,
+   "label": "in review",
+   "link": "https://example.com/review"
+  },
+  {
+   "value": 4,
+   "label": "due in 7 days",
+   "link": "https://example.com/week"
+  }
+ ],
+ "insight": "4 of 9 late are in review. Clear those first.",
+ "teams": [
+  {
+   "team": "Sample A",
+   "late": 5
+  },
+  {
+   "team": "Sample B",
+   "late": 3
+  },
+  {
+   "team": "Sample C",
+   "late": 1
+  }
+ ],
+ "events": [
+  {
+   "title": "Focus block",
+   "start": "2026-12-27T08:00:00-08:00",
+   "end": "2026-12-27T10:00:00-08:00",
+   "link": "https://example.com/e1"
+  },
+  {
+   "title": "Team meeting",
+   "start": "2026-12-28T10:00:00-08:00",
+   "end": "2026-12-28T11:00:00-08:00",
+   "link": "https://example.com/e2"
+  }
+ ],
+ "tasks": [
+  {
+   "title": "Review the sample budget",
+   "due": "2026-12-18",
+   "link": "https://example.com/t1"
+  },
+  {
+   "title": "Answer the sample letter",
+   "due": "2026-12-22",
+   "link": "https://example.com/t2"
+  },
+  {
+   "title": "Plan the sample event",
+   "due": "2026-12-30",
+   "link": "https://example.com/t3"
+  }
+ ]
+}
